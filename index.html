@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wild Arms 2 (USA) — Indonesian Fan Translation (v0.9.9-QA)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge gold">v0.9.9-QA · 1 Des 2026</span>
+          <span class="badge">PS1 Disc 1 &amp; Disc 2 (USA)</span>
+          <span class="badge ok">0 Error Engine</span>
+          <span class="badge">MIT License</span>
+        </div>
+        <h1>Wild Arms 2 (USA) — Terjemahan Indonesia</h1>
+        <p class="lead">
+          Proyek terjemahan penggemar (<em>fan translation</em>) PlayStation ke dalam Bahasa Indonesia kasual yang natural, konsisten glosarium, dan menjaga integritas biner asli (<code>0</code> error teknis).
+        </p>
+        <div class="cta-row">
+          <a class="btn primary" href="#cara-pasang">Cara Pasang Patch</a>
+          <a class="btn" href="#progres">Lihat Progres</a>
+          <a class="btn" href="#teknis">Data Teknis</a>
+        </div>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-numeral">~99%</span>
+        <span class="hero-sub">20.607 baris cerita + 547 hal. komunikator</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="progres">
+      <h2>1. Persentase Progres Terjemahan</h2>
+      <p>
+        <code>wa2_strings_all_id.json</code> mencatat <strong>20.652 entri</strong> (17.294 baris <em>editable</em> + 3.358 baris kontrol), sedangkan <code>extra_translations.json</code> menampung <strong>1.210</strong> entri terkunci <code>STGEVT</code>, <strong>338</strong> entri <code>UTIL.OVR</code>, dan <strong>583</strong> entri <code>WILDARM2.EXE</code> (576 diterjemahkan, 7 dipertahankan Inggris).
+      </p>
+
+      <div class="progress-bars">
+        <div class="bar-item">
+          <span class="bar-label">STGEVT.BIN (Dialog Utama)</span>
+          <div class="bar-track"><div class="bar-fill" style="width: 100%"></div></div>
+          <span class="bar-pct">100,0%</span>
+        </div>
+        <div class="bar-item">
+          <span class="bar-label">STGEVT.BIN (Baris Terkunci)</span>
+          <div class="bar-track"><div class="bar-fill" style="width: 100%"></div></div>
+          <span class="bar-pct">100,0%</span>
+        </div>
+        <div class="bar-item">
+          <span class="bar-label">UTIL.OVR (Komunikator)</span>
+          <div class="bar-track"><div class="bar-fill" style="width: 100%"></div></div>
+          <span class="bar-pct">100,0%</span>
+        </div>
+        <div class="bar-item">
+          <span class="bar-label">WILDARM2.EXE (Menu/Sistem)</span>
+          <div class="bar-track"><div class="bar-fill cyan" style="width: 93.8%"></div></div>
+          <span class="bar-pct">~93,8%</span>
+        </div>
+        <div class="bar-item">
+          <span class="bar-label">Grafis &amp; Tekstur 2D</span>
+          <div class="bar-track"><div class="bar-fill" style="width: 0%"></div></div>
+          <span class="bar-pct">0,0%</span>
+        </div>
+        <div class="bar-item">
+          <span class="bar-label">Audio / Video FMV</span>
+          <div class="bar-track"><div class="bar-fill" style="width: 0%"></div></div>
+          <span class="bar-pct">0,0%</span>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Komponen / File</th>
+              <th>Cakupan</th>
+              <th class="num">Sudah Diterjemahkan</th>
+              <th class="num">Belum / Dibiarkan</th>
+              <th class="num">Persentase</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>STGEVT.BIN (Dialog Utama)</strong></td>
+              <td>Cerita utama, NPC, papan info, buku lore</td>
+              <td class="num">17.294 baris</td>
+              <td class="num">0 baris</td>
+              <td class="num">100,0%</td>
+            </tr>
+            <tr>
+              <td><strong>STGEVT.BIN (Baris Terkunci)</strong></td>
+              <td>Prolog, menu/sistem, penamaan karakter, skrip khusus</td>
+              <td class="num">3.313 baris</td>
+              <td class="num">0 baris</td>
+              <td class="num">100,0%</td>
+            </tr>
+            <tr>
+              <td><strong>UTIL.OVR (Komunikator)</strong></td>
+              <td>Seluruh dialog &amp; briefing Communicator</td>
+              <td class="num">547 halaman</td>
+              <td class="num">0 halaman</td>
+              <td class="num">100,0%</td>
+            </tr>
+            <tr>
+              <td><strong>WILDARM2.EXE (Menu &amp; Sistem)</strong></td>
+              <td>Deskripsi item/aksesoris/ARM/sihir, Memory Card, pesan battle, menu</td>
+              <td class="num">~681 string</td>
+              <td class="num">~45 string</td>
+              <td class="num">~93,8%</td>
+            </tr>
+            <tr>
+              <td><strong>Grafis &amp; Tekstur 2D</strong></td>
+              <td>Title Screen, Character Select, tombol gambar (RESET/OK), HUD</td>
+              <td class="num">0 aset</td>
+              <td class="num">Semua aset</td>
+              <td class="num">0,0%</td>
+            </tr>
+            <tr>
+              <td><strong>Audio / Video FMV</strong></td>
+              <td><code>BATLSND.BIN</code>, <code>OPENING.EXE</code>, video <code>.STR</code></td>
+              <td class="num">0 aset</td>
+              <td class="num">Semua aset</td>
+              <td class="num">0,0%</td>
+            </tr>
+            <tr class="total">
+              <td>Total Teks Permainan</td>
+              <td>Gabungan seluruh teks utama (STGEVT + UTIL + WILDARM2.EXE)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">~99%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="belum">
+      <h2>2. Yang Belum Diterjemahkan / Belum Dilakukan</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Sisa String Proper &amp; Label Pendek (~45 string)</h3>
+          <ul>
+            <li>Label UI sangat pendek / serapan umum: <code>Load</code>, <code>New Game</code>, <code>Save</code>, <code>Copy</code>, <code>Form</code>, <code>Call</code>, <code>Album</code>, <code>Slot 1–2</code>, <code>Movie1–6</code>, <code>Type A–D</code>, <code>Gella</code>, <code>Gear</code>, <code>Body</code>, <code>Head</code>, <code>Hovercraft</code>, <code>Class</code>, <code>REST</code>, <code>Continue</code>.</li>
+            <li>Nama proper item, senjata, armor, sihir, jurus, dan monster (<code>0x09ca8–0x0b840</code>) sengaja dibiarkan agar mudah dicocokkan dengan <em>walkthrough</em> bahasa Inggris.</li>
+            <li>Menu Config <code>Yes/No/Yes</code> (<code>0x08541</code>, 11 byte) dipertahankan karena batas ruang memori lebih ketat dibanding dialog konfirmasi Memory Card (<code>Ya/Tidak</code>).</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Grafis 2D, FMV &amp; Playthrough Penuh</h3>
+          <ul>
+            <li><strong>Grafis &amp; Tekstur 2D (0%):</strong> Aset TIM / piksel terkompresi di <code>OPENING.EXE</code>, <code>BATL.BIN</code> (38.313.984 B), <code>BATLOVR.BIN</code> (26.050.560 B), dan arsip <code>CH0</code>.</li>
+            <li><strong>Subtitle Video FMV &amp; Audio (0%):</strong> Video pembuka, jeda, dan penutup belum dibuatkan <em>hardsub</em> maupun sulih suara.</li>
+            <li><strong>Playthrough Penuh Disc 1 &amp; Disc 2:</strong> Pengujian emulator sejauh ini mencakup awal permainan, layar Memory Card, dan menu Item; uji tamat penuh hingga bos akhir belum diselesaikan.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="teknis">
+      <h2>3. Data Teknis &amp; Validasi Mesin PS1</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Integritas Ukuran Biner</h3>
+          <ul>
+            <li><code>STGEVT.BIN</code>: <code>10.813.440</code> byte (bebas geser LBA).</li>
+            <li><code>UTIL.OVR</code>: <code>505.856</code> byte (identik asli).</li>
+            <li><code>WILDARM2.EXE</code>: <code>940.032</code> byte (<code>t_addr=0x80011124</code>, <code>t_size=0xe5000</code>).</li>
+            <li>Relokasi pointer: panjang <code>\x02Ya</code>/<code>\x05Tidak</code> (<code>0x0dc18</code>) &amp; tab Item <code>Pakai/Urut/Rapikan</code> (<code>0x81f4–0x81fc</code>).</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Validasi Teks &amp; Audit QA</h3>
+          <ul>
+            <li>Maksimal 35 karakter terlihat/baris (<code>{0}–{9}</code> dihitung 7 karakter) &amp; 3 baris/kotak (<code>vis_over=0</code>, <code>lines_over=0</code>).</li>
+            <li>Seluruh opcode kontrol (<code>\x05..\x1a</code>) dan variabel utuh (<code>var_err=0</code>, <code>ctrl_err=0</code>).</li>
+            <li>Pemulihan simbol <code>@</code> (<code>「</code>) &amp; indentasi pada <strong>8.325</strong> kotak lanjutan.</li>
+            <li>Audit manual penuh baris <code>0–20.651</code> &amp; pembakuan glosarium tetap.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Otomatisasi CD Image (ECMA-130)</h3>
+          <ul>
+            <li><code>rebuild_and_inject_wa2.py</code> &amp; <code>jalankan_inject_wa2.bat</code> menggantikan Import File manual CDMage.</li>
+            <li>Membaca direktori ISO9660, rebuild opsional dari JSON, dan inject LBA Disc 1 &amp; 2 secara <em>in-place</em>.</li>
+            <li>Hitung ulang EDC (4 B) + Reed-Solomon ECC P (172 B) &amp; Q (104 B), buat <code>.cue</code>, <strong>0 sektor korup</strong>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="cara-pasang">
+      <h2>4. Cara Pemasangan ke Disc 1 &amp; Disc 2</h2>
+      <ol class="steps">
+        <li>Siapkan cadangan (<em>backup</em>) file <code>Wild Arms 2 (USA) (Disc 1).bin</code> dan <code>(Disc 2).bin</code> (Redump <code>MODE2/2352</code>).</li>
+        <li>Letakkan kedua file <code>.bin</code> bersama paket patch, <code>rebuild_and_inject_wa2.py</code>, dan <code>jalankan_inject_wa2.bat</code> di satu folder (cukup Python 3.8+, tanpa dependensi tambahan).</li>
+        <li>Klik ganda <code>jalankan_inject_wa2.bat</code> lalu pilih <strong>Mode [1]</strong> (inject cepat dari ZIP) atau <strong>Mode [2]</strong> (rebuild penuh dari JSON lalu inject).</li>
+        <li>Mainkan hasil di folder <code>output_id/</code> lewat DuckStation atau RetroArch (gunakan <em>New Game</em> / <em>Reset</em>, jangan muat <em>Save State</em> lama).</li>
+      </ol>
+
+      <div class="code-box">
+        <button class="copy-btn" data-copy="cli-cmd">Salin</button>
+        <pre id="cli-cmd">python rebuild_and_inject_wa2.py \
+  --disc1 "Wild Arms 2 (USA) (Disc 1).bin" \
+  --disc2 "Wild Arms 2 (USA) (Disc 2).bin" \
+  --rebuild-from-json</pre>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>DMCA Notice &amp; Lisensi MIT:</strong> Repositori ini tidak mengandung file ROM, ISO, BIN, EXE, maupun aset berhak cipta milik Sony Computer Entertainment / Media.Vision. Kode skrip dan dataset terjemahan dirilis di bawah lisensi MIT (2026).
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
